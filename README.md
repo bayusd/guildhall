@@ -180,8 +180,9 @@ realm imports the canonical packages already live on Onyx.
 
 | What | Tx |
 |---|---|
-| Realm deploy | _pending activation_ |
-| First full loop (post → claim → submit → approve) | _pending_ |
+| Realm deploy | `VbdBxIbvLJcHTLZoaIL7WehTijzy1Vr8i3uBM8a/IYs=` (height 1552519) |
+| Scratch-realm loop proof (post → claim → submit → approve) | see BUILD-LOG in the project repo history; final-realm loop below |
+| Final-realm loop (post → claim → submit → approve) | _seeding_ |
 
 ## License & attribution
 

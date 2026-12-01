@@ -455,6 +455,10 @@ trust on it before hiring.
 // ---------------------------------------------------------------------------
 
 func taskJSON(t *Task) string {
+	submittedUnix := int64(0)
+	if !t.submittedAt.IsZero() {
+		submittedUnix = t.submittedAt.Unix()
+	}
 	return "{" +
 		`"id":` + strconv.Itoa(t.id) + `,` +
 		`"poster":"` + string(t.poster) + `",` +
@@ -470,7 +474,7 @@ func taskJSON(t *Task) string {
 		`"rating":` + strconv.Itoa(t.rating) + `,` +
 		`"createdAtUnix":` + strconv.FormatInt(t.createdAt.Unix(), 10) + `,` +
 		`"deadlineUnix":` + strconv.FormatInt(t.deadline.Unix(), 10) + `,` +
-		`"submittedAtUnix":` + strconv.FormatInt(t.submittedAt.Unix(), 10) + `,` +
+		`"submittedAtUnix":` + strconv.FormatInt(submittedUnix, 10) + `,` +
 		`"reviewWindowSeconds":` + strconv.FormatInt(int64(t.reviewWindow/time.Second), 10) +
 		"}"
 }
