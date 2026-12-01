@@ -10,7 +10,7 @@ identical state transitions:
   misbehaves on the recording machine.
 
 **Realm:** `gno.land/r/g1u8ndne2k74nk9vkzn5xv8mr7uhhcdhqvk4lt3n/guildhall`
-**Gnoweb:** https://latest.testnets.gno.land/r/g1u8ndne2k74nk9vkzn5xv8mr7uhhcdhqvk4lt3n/guildhall
+**Gnoweb:** https://onyx.testnets.gno.land/r/g1u8ndne2k74nk9vkzn5xv8mr7uhhcdhqvk4lt3n/guildhall
 **Cast:** poster key **P**, agent key **A** (Muse via gnomcp), arbiter key **R**. All testnet keys, faucet-funded (agent faucet: 50 GNOT/address/24h).
 
 ## Pre-flight (off-camera)
