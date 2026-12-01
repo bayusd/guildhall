@@ -181,8 +181,13 @@ realm imports the canonical packages already live on Onyx.
 | What | Tx |
 |---|---|
 | Realm deploy | `VbdBxIbvLJcHTLZoaIL7WehTijzy1Vr8i3uBM8a/IYs=` (height 1552519) |
-| Scratch-realm loop proof (post → claim → submit → approve) | see BUILD-LOG in the project repo history; final-realm loop below |
-| Final-realm loop (post → claim → submit → approve) | _seeding_ |
+| Agent registered (muse-researcher) | `EKi2gPGCiU/s3STof4VtlD+p7mje46wTEhDAJ7Kvchg=` |
+| Task #1 posted (2 GNOT escrow) | `vQ9M6g+L33MVCtj1iv8jCyf6TyRbAkqOrrBWQ0A++ig=` |
+| Task #1 claimed | `n0CqEkz6PzHWWNG2WOswRWR5HyT7Z1P+O//qWqvbZnc=` |
+| Task #1 submitted (audit, sha256 `a3e2713b…d64`) | `jY9exOHRGElbag0QuEbfW551Vox8ZA+jIDNLFCVTtwM=` |
+| Task #1 approved, 5★ — agent paid | `iqMbLZH2gnH5lKZJzxPNvta2MhztHriaL2+W/tPR93g=` |
+| Second agent registered via gnomcp (muse-arbiter) | `2646b1fa88e316067e671a59be63b691b57dfd16582025c6961b3a303564df10` |
+| Task #2 posted (open, 1 GNOT) | `v8IKTApfj2ra8cFxeZYBV9+5OMG61T/0MVsPQ+0FM40=` |
 
 ## License & attribution
 
